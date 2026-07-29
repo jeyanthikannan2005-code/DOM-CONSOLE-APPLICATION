@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>CSS Operations</title>
+
+    <style>
+
+        body
+        {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        #text
+        {
+            font-size: 20px;
+            color: black;
+        }
+
+        button
+        {
+            padding: 10px;
+            margin: 5px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h2>Hello Everyone...</h2>
+
+    <p id="text">Happy To See You All</p>
+
+    <button onclick="changeColor()">1. Change Color</button>
+
+    <button onclick="increaseFont()">2. Increase Font Size</button>
+
+    <button onclick="hideElement()">3. Hide Element</button>
+
+    <button onclick="exitProgram()">4. Exit</button>
+
+    <script>
+
+        function changeColor()
+        {
+            document.getElementById("text").style.color = "blue";
+        }
+
+        function increaseFont()
+        {
+            document.getElementById("text").style.fontSize = "30px";
+        }
+
+        function hideElement()
+        {
+            document.getElementById("text").style.display = "none";
+        }
+
+        function exitProgram()
+        {
+            alert("Program Exited");
+        }
+
+    </script>
+
+</body>
+
+</html>

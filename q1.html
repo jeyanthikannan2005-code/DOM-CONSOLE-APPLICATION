@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Menu Driven Program</title>
+
+    <style>
+
+        body
+        {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        input
+        {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button
+        {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        #result
+        {
+            font-size:20px;
+            margin-top:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<h2>Enter Your Data</h2>
+
+<input type="text" id="text" placeholder="Enter Text"><br>
+
+<input type="number" id="num1" placeholder="First Number"><br>
+
+<input type="number" id="num2" placeholder="Second Number"><br>
+
+<button onclick="readText()">1. Read Text</button>
+
+<button onclick="addNumbers()">2. Add Numbers</button>
+
+<button onclick="changeCSS()">3. Change CSS</button>
+
+<button onclick="exitProgram()">4. Exit</button>
+
+<p id="result"></p>
+
+<script>
+
+function readText()
+{
+    let text = document.getElementById("text").value;
+
+    document.getElementById("result").innerHTML = text;
+}
+
+function addNumbers()
+{
+    let a = Number(document.getElementById("num1").value);
+
+    let b = Number(document.getElementById("num2").value);
+
+    let sum = a + b;
+
+    document.getElementById("result").innerHTML = "Sum = " + sum;
+}
+
+function changeCSS()
+{
+    document.body.style.backgroundColor = "lightblue";
+
+    document.getElementById("result").style.color = "red";
+
+    document.getElementById("result").style.fontSize = "25px";
+
+    document.getElementById("result").innerHTML = "CSS Changed";
+}
+
+function exitProgram()
+{
+    document.getElementById("result").innerHTML = "Program Ended";
+}
+
+</script>
+
+</body>
+
+</html>
